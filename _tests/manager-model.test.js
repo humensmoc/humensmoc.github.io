@@ -19,6 +19,15 @@ const library = {
   ],
   articles: [
     {
+      id: 'ai-article',
+      title: 'AI 整理的游戏文章',
+      recommendation: 'AI 草稿',
+      categoryId: 'game-design',
+      tagIds: ['level-design'],
+      status: 'ai-draft',
+      updatedAt: '2026-07-22T01:00:00.000Z',
+    },
+    {
       id: 'draft-article',
       title: '关卡节奏分析',
       recommendation: '草稿',
@@ -39,8 +48,8 @@ const library = {
   ],
 };
 
-test('reports draft and published counts', () => {
-  assert.deepEqual(getLibraryStats(library), { total: 2, drafts: 1, published: 1 });
+test('reports ai-draft, draft, and published counts', () => {
+  assert.deepEqual(getLibraryStats(library), { total: 3, aiDrafts: 1, drafts: 1, published: 1 });
 });
 
 test('filters managed articles by combined criteria and newest update first', () => {
@@ -52,13 +61,19 @@ test('filters managed articles by combined criteria and newest update first', ()
   }).map(({ id }) => id), ['published-article']);
 
   assert.deepEqual(filterManagedArticles(library, {
+    query: '', status: 'ai-draft', categoryId: 'all', tagId: 'all',
+  }).map(({ id }) => id), ['ai-article']);
+
+  assert.deepEqual(filterManagedArticles(library, {
     query: '', status: 'all', categoryId: 'all', tagId: 'all',
-  }).map(({ id }) => id), ['published-article', 'draft-article']);
+  }).map(({ id }) => id), ['published-article', 'draft-article', 'ai-article']);
 });
 
 test('counts category and Tag references', () => {
-  assert.equal(countCategoryArticles(library, 'game-design'), 1);
+  assert.equal(countCategoryArticles(library, 'game-design'), 2);
+  assert.equal(countCategoryArticles(library, 'interaction-design'), 1);
   assert.equal(countCategoryArticles(library, 'missing'), 0);
+  assert.equal(countTagArticles(library, 'level-design'), 2);
   assert.equal(countTagArticles(library, 'onboarding'), 1);
   assert.equal(countTagArticles(library, 'missing'), 0);
 });

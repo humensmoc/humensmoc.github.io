@@ -5,6 +5,7 @@ function normalized(value) {
 export function getLibraryStats(library) {
   return {
     total: library.articles.length,
+    aiDrafts: library.articles.filter(({ status }) => status === 'ai-draft').length,
     drafts: library.articles.filter(({ status }) => status === 'draft').length,
     published: library.articles.filter(({ status }) => status === 'published').length,
   };

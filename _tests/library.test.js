@@ -13,6 +13,7 @@ import {
   renameCategory,
   renameTag,
   replaceAndDeleteCategory,
+  setArticleStatus,
   unpublishArticle,
   updateArticle,
   validateLibrary,
@@ -118,6 +119,13 @@ test('requires publication time for published articles', () => {
   assert.match(validateLibrary(library).join('\n'), /已发布文章缺少发布时间/);
 });
 
+test('accepts ai-draft as an unverified status without a publication time', () => {
+  const library = validLibrary();
+  library.articles[0].status = 'ai-draft';
+
+  assert.deepEqual(validateLibrary(library), []);
+});
+
 test('rejects unknown publication states', () => {
   const library = validLibrary();
   library.articles[0].status = 'archived';
@@ -185,6 +193,30 @@ test('publishes, withdraws, and republishes with the first publication time', ()
   assert.equal(published.articles[0].status, 'published');
   assert.equal(withdrawn.articles[0].status, 'draft');
   assert.equal(republished.articles[0].publishedAt, '2026-07-22T01:00:00.000Z');
+});
+
+test('switches status between ai-draft, draft, and published', () => {
+  const published = setArticleStatus(validLibrary(), 'article-1', 'published', {
+    now: '2026-07-22T01:00:00.000Z',
+  });
+  const aiDraft = setArticleStatus(published, 'article-1', 'ai-draft', {
+    now: '2026-07-22T02:00:00.000Z',
+  });
+  const draft = setArticleStatus(aiDraft, 'article-1', 'draft', {
+    now: '2026-07-22T03:00:00.000Z',
+  });
+
+  assert.equal(published.articles[0].status, 'published');
+  assert.equal(published.articles[0].publishedAt, '2026-07-22T01:00:00.000Z');
+  assert.equal(aiDraft.articles[0].status, 'ai-draft');
+  assert.equal(aiDraft.articles[0].publishedAt, '2026-07-22T01:00:00.000Z');
+  assert.equal(draft.articles[0].status, 'draft');
+});
+
+test('rejects unknown statuses when switching', () => {
+  assert.throws(() => setArticleStatus(validLibrary(), 'article-1', 'archived', {
+    now: '2026-07-22T01:00:00.000Z',
+  }), /状态无效/);
 });
 
 test('deletes an article', () => {

@@ -5,11 +5,10 @@ import {
   deleteArticle,
   deleteCategory,
   deleteTag,
-  publishArticle,
   renameCategory,
   renameTag,
   replaceAndDeleteCategory,
-  unpublishArticle,
+  setArticleStatus,
   updateArticle,
 } from './library.js';
 import {
@@ -21,6 +20,7 @@ import {
 
 const elements = {
   totalCount: document.querySelector('#total-count'),
+  aiDraftCount: document.querySelector('#ai-draft-count'),
   draftCount: document.querySelector('#draft-count'),
   publishedCount: document.querySelector('#published-count'),
   updatedAt: document.querySelector('#updated-at'),
@@ -37,12 +37,38 @@ const elements = {
   articleForm: document.querySelector('#article-form'),
   editorState: document.querySelector('#editor-state'),
   editorTitle: document.querySelector('#editor-title'),
-  articleStatus: document.querySelector('#article-status'),
-  publishToggle: document.querySelector('#publish-toggle'),
+  articleStatusSelect: document.querySelector('#article-status-select'),
   deleteArticle: document.querySelector('#delete-article'),
   categoryPicker: document.querySelector('#category-picker'),
   tagPicker: document.querySelector('#tag-picker'),
 };
+
+const STATUS_LABELS = {
+  'ai-draft': 'AI 草稿',
+  draft: '草稿',
+  published: '已发布',
+};
+
+const STATUS_TRANSITION_MESSAGES = {
+  'ai-draft': '文章已转为 AI 草稿',
+  draft: '文章已转为草稿',
+  published: '文章已发布',
+};
+
+function statusLabel(status) {
+  return STATUS_LABELS[status] ?? '草稿';
+}
+
+function renderStatusButtons(status) {
+  for (const button of elements.articleStatusSelect.querySelectorAll('button')) {
+    button.setAttribute('aria-checked', String(button.dataset.status === status));
+  }
+}
+
+function selectedStatus() {
+  const active = elements.articleStatusSelect.querySelector('button[aria-checked="true"]');
+  return active?.dataset.status ?? 'draft';
+}
 
 let library;
 let selectedArticleId = null;
@@ -81,6 +107,7 @@ function selectedArticle() {
 function renderStats() {
   const stats = getLibraryStats(library);
   elements.totalCount.textContent = stats.total;
+  elements.aiDraftCount.textContent = stats.aiDrafts;
   elements.draftCount.textContent = stats.drafts;
   elements.publishedCount.textContent = stats.published;
   elements.updatedAt.textContent = new Date(library.meta.updatedAt).toLocaleString('zh-CN');
@@ -128,7 +155,10 @@ function renderArticleList() {
     const category = library.categories.find(({ id }) => id === article.categoryId)?.name ?? '未知分类';
     const meta = document.createElement('span');
     meta.className = 'article-row-meta';
-    meta.textContent = `${article.status === 'published' ? '已发布' : '草稿'} · ${category}`;
+    const statusChip = document.createElement('span');
+    statusChip.className = `status-chip ${article.status}`;
+    statusChip.textContent = statusLabel(article.status);
+    meta.append(statusChip, document.createTextNode(` · ${category}`));
     button.append(title, meta);
     button.addEventListener('click', () => {
       if (!confirmDiscard()) return;
@@ -316,9 +346,8 @@ function renderArticleForm() {
   elements.articleForm.reset();
   elements.editorState.textContent = article ? 'EDIT ARTICLE' : 'NEW DRAFT';
   elements.editorTitle.textContent = article?.title || '新建文章';
-  elements.articleStatus.textContent = article?.status === 'published' ? '已发布' : '草稿';
-  elements.articleStatus.className = `status-chip ${article?.status === 'published' ? 'published' : 'draft'}`;
-  elements.publishToggle.textContent = article?.status === 'published' ? '撤回为草稿' : '发布';
+  const status = article?.status ?? 'draft';
+  renderStatusButtons(status);
   elements.deleteArticle.disabled = !article;
 
   const categoryInput = elements.articleForm.elements.categoryId;
@@ -381,18 +410,25 @@ function handleAction(action) {
   };
 }
 
-async function saveCurrent() {
+async function submitArticle(message, targetStatus = selectedStatus()) {
   const timestamp = now();
-  if (selectedArticleId) {
-    await persist(updateArticle(library, selectedArticleId, articleInput(), { now: timestamp }));
+  let id = selectedArticleId;
+  let next;
+  if (id) {
+    next = updateArticle(library, id, articleInput(), { now: timestamp });
   } else {
-    const id = crypto.randomUUID();
-    await persist(createArticle(library, articleInput(), { id, now: timestamp }));
-    selectedArticleId = id;
+    id = crypto.randomUUID();
+    next = createArticle(library, articleInput(), { id, now: timestamp });
   }
+  const savedStatus = next.articles.find((article) => article.id === id).status;
+  if (savedStatus !== targetStatus) {
+    next = setArticleStatus(next, id, targetStatus, { now: timestamp });
+  }
+  await persist(next, message);
+  selectedArticleId = id;
   renderArticleForm();
   renderArticleList();
-  return selectedArticleId;
+  return id;
 }
 
 function makeManagementButton(text, className, action) {
@@ -412,7 +448,16 @@ elements.articleForm.addEventListener('input', markArticleContentDirty);
 elements.articleForm.addEventListener('change', markArticleContentDirty);
 elements.articleForm.addEventListener('submit', handleAction(async (event) => {
   event.preventDefault();
-  await saveCurrent();
+  await submitArticle('已保存');
+}));
+
+elements.articleStatusSelect.addEventListener('click', handleAction(async (event) => {
+  const button = event.target.closest('button[data-status]');
+  if (!button) return;
+  const targetStatus = button.dataset.status;
+  const currentStatus = selectedArticle()?.status;
+  if (selectedArticleId && currentStatus === targetStatus) return;
+  await submitArticle(STATUS_TRANSITION_MESSAGES[targetStatus] ?? '文章状态已更新', targetStatus);
 }));
 
 elements.newArticle.addEventListener('click', () => {
@@ -422,16 +467,6 @@ elements.newArticle.addEventListener('click', () => {
   renderArticleList();
   elements.articleForm.elements.url.focus();
 });
-
-elements.publishToggle.addEventListener('click', handleAction(async () => {
-  if (!selectedArticleId || dirty) await saveCurrent();
-  const article = selectedArticle();
-  const next = article.status === 'published'
-    ? unpublishArticle(library, article.id, { now: now() })
-    : publishArticle(library, article.id, { now: now() });
-  await persist(next, article.status === 'published' ? '文章已撤回为草稿' : '文章已发布');
-  renderArticleForm();
-}));
 
 elements.deleteArticle.addEventListener('click', handleAction(async () => {
   const article = selectedArticle();

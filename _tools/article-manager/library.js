@@ -2,6 +2,8 @@ export function normalizeName(value) {
   return typeof value === 'string' ? value.trim() : '';
 }
 
+export const ARTICLE_STATUSES = ['ai-draft', 'draft', 'published'];
+
 function isObject(value) {
   return value !== null && typeof value === 'object' && !Array.isArray(value);
 }
@@ -114,7 +116,7 @@ export function validateLibrary(library) {
       }
     }
 
-    if (!['draft', 'published'].includes(article.status)) {
+    if (!ARTICLE_STATUSES.includes(article.status)) {
       errors.push(`文章 ${id || '(未知)'} 的状态无效`);
     }
     if (!isTimestamp(article.createdAt)) errors.push(`文章 ${id || '(未知)'} 的创建时间无效`);
@@ -122,7 +124,7 @@ export function validateLibrary(library) {
     if (article.status === 'published' && !isTimestamp(article.publishedAt)) {
       errors.push(`已发布文章缺少发布时间：${id || '(未知)'}`);
     }
-    if (article.status === 'draft' && article.publishedAt !== null && !isTimestamp(article.publishedAt)) {
+    if (article.status !== 'published' && article.publishedAt !== null && !isTimestamp(article.publishedAt)) {
       errors.push(`文章 ${id || '(未知)'} 的发布时间无效`);
     }
   }
@@ -183,21 +185,22 @@ export function updateArticle(library, articleId, input, { now }) {
   return finalize(next, now);
 }
 
-export function publishArticle(library, articleId, { now }) {
+export function setArticleStatus(library, articleId, status, { now }) {
+  if (!ARTICLE_STATUSES.includes(status)) throw new Error('文章状态无效');
   const next = cloneLibrary(library);
   const article = findArticle(next, articleId);
-  article.status = 'published';
-  article.publishedAt ??= now;
+  article.status = status;
+  if (status === 'published') article.publishedAt ??= now;
   article.updatedAt = now;
   return finalize(next, now);
 }
 
+export function publishArticle(library, articleId, { now }) {
+  return setArticleStatus(library, articleId, 'published', { now });
+}
+
 export function unpublishArticle(library, articleId, { now }) {
-  const next = cloneLibrary(library);
-  const article = findArticle(next, articleId);
-  article.status = 'draft';
-  article.updatedAt = now;
-  return finalize(next, now);
+  return setArticleStatus(library, articleId, 'draft', { now });
 }
 
 export function deleteArticle(library, articleId, { now }) {

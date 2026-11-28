@@ -20,6 +20,7 @@
 
   <section class="status-bar" aria-label="数据状态">
     <span>全部 <strong id="total-count">—</strong></span>
+    <span>AI 草稿 <strong id="ai-draft-count">—</strong></span>
     <span>草稿 <strong id="draft-count">—</strong></span>
     <span>已发布 <strong id="published-count">—</strong></span>
     <span>最后保存 <strong id="updated-at">—</strong></span>
@@ -44,6 +45,7 @@
             状态
             <select id="status-filter">
               <option value="all">全部</option>
+              <option value="ai-draft">AI 草稿</option>
               <option value="draft">草稿</option>
               <option value="published">已发布</option>
             </select>
@@ -68,7 +70,11 @@
           <p id="editor-state" class="eyebrow">NEW DRAFT</p>
           <h2 id="editor-title">新建文章</h2>
         </div>
-        <span id="article-status" class="status-chip draft">草稿</span>
+        <div id="article-status-select" class="status-segmented" role="radiogroup" aria-label="文章状态">
+          <button type="button" role="radio" class="status-option" data-status="ai-draft">AI 草稿</button>
+          <button type="button" role="radio" class="status-option" data-status="draft">草稿</button>
+          <button type="button" role="radio" class="status-option" data-status="published">已发布</button>
+        </div>
       </div>
 
       <form id="article-form">
@@ -82,7 +88,7 @@
         </label>
         <label>
           推荐理由 <span aria-hidden="true">*</span>
-          <textarea name="recommendation" required rows="8" placeholder="为什么保留并推荐这篇文章？它适合谁、能解决什么问题？"></textarea>
+          <textarea name="recommendation" required rows="5" placeholder="为什么保留并推荐这篇文章？它适合谁、能解决什么问题？"></textarea>
         </label>
         <div class="field-control">
           <label id="category-picker-label">主分类 <span aria-hidden="true">*</span></label>
@@ -131,7 +137,6 @@
 
         <div class="form-actions">
           <button class="button primary" type="submit">保存</button>
-          <button id="publish-toggle" class="button publish" type="button">发布</button>
           <button id="delete-article" class="button danger" type="button" disabled>删除文章</button>
         </div>
       </form>
