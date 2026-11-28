@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "updatedAt": "2026-08-28T03:17:07.311Z"
+    "updatedAt": "2026-09-03T13:48:20.504Z"
   },
   "categories": [
     {
@@ -27,6 +27,10 @@
     {
       "id": "ea68689a-3fa6-495f-944e-5c3d0f8bbc4e",
       "name": "访谈"
+    },
+    {
+      "id": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "name": "其他网页"
     }
   ],
   "tags": [
@@ -61,6 +65,14 @@
     {
       "id": "5947f1f7-97c0-450a-ad0a-284164438414",
       "name": "访谈"
+    },
+    {
+      "id": "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92",
+      "name": "AI"
+    },
+    {
+      "id": "259a3778-85df-4563-b505-e6a8e3bec1cd",
+      "name": "跑团"
     }
   ],
   "articles": [
@@ -110,8 +122,1170 @@
       ],
       "status": "published",
       "createdAt": "2026-08-28T03:16:25.600Z",
-      "updatedAt": "2026-08-28T03:16:26.855Z",
+      "updatedAt": "2026-09-03T12:56:23.740Z",
       "publishedAt": "2026-08-28T03:16:26.855Z"
+    },
+    {
+      "id": "563bab1e-1823-4cdd-9335-658300c952f6",
+      "url": "https://airealm.com",
+      "title": "AIRealm 一个AI跑团产品",
+      "recommendation": "玩了一局极乐迪斯科剧本，挺有意思的",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [
+        "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92",
+        "259a3778-85df-4563-b505-e6a8e3bec1cd"
+      ],
+      "status": "draft",
+      "createdAt": "2026-09-03T12:57:29.105Z",
+      "updatedAt": "2026-09-03T12:57:51.669Z",
+      "publishedAt": "2026-09-03T12:57:50.518Z"
+    },
+    {
+      "id": "6deb932e-2a01-4336-adba-b938491cf3c2",
+      "url": "https://zhuanlan.zhihu.com/p/2060511129793737750?share_code=Tt3fuqSGZcOS&utm_psn=2078876670908539083",
+      "title": "AI辅助跑团与游戏叙事设计：状态机何以成为游戏性的基石",
+      "recommendation": "从状态机的角度解释 AI 辅助跑团与游戏叙事设计中的“游戏性”来源，把叙事状态与系统状态打通，对做 AI 跑团、叙事系统或状态驱动的游戏设计都有直接参考价值。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "f9198e91-d710-4819-bae3-0d20265c70e9",
+        "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92",
+        "259a3778-85df-4563-b505-e6a8e3bec1cd"
+      ],
+      "status": "draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:48:04.923Z",
+      "publishedAt": null
+    },
+    {
+      "id": "2fd79ae0-2f09-4727-ad5e-58c5c1db7cea",
+      "url": "https://www.zhihu.com/question/11416391656/answer/2054940208743854941?share_code=oAedEmeed0wB&utm_psn=2078876616017692593",
+      "title": "它说的每一句话，到底是不是游戏系统承认的事实？",
+      "recommendation": "讨论叙事与系统的一致性边界——游戏/主持人所说的话是否会被系统当作“事实”对待，是理解交互叙事可信度与状态管理问题的好切口。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "f9198e91-d710-4819-bae3-0d20265c70e9",
+        "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92"
+      ],
+      "status": "draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:48:20.504Z",
+      "publishedAt": null
+    },
+    {
+      "id": "7a3c698a-2fa3-4924-9eb5-69393b44186f",
+      "url": "https://airealm.com/user/account",
+      "title": "AIRealm：一个 AI 跑团项目（含全知全能版《极乐迪斯科》存档的账号页）",
+      "recommendation": "一个以 Google 账号登录的 AI 跑团项目，账户内提供“全知全能版极乐迪斯科”式的存档体验，可当作 AI 驱动叙事/跑团产品的案例来研究其形态与玩法。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [
+        "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92",
+        "259a3778-85df-4563-b505-e6a8e3bec1cd"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "66c98fb8-4eb8-4748-b186-2de702f7aa17",
+      "url": "https://www.choiceofgames.com/2016/12/how-to-write-intentional-choices/",
+      "title": "如何设计有意图的选项（Choice of Games）",
+      "recommendation": "Choice of Games 官方设计博客，讲解如何在互动小说中写出真正“有意图、有意义”的选项，是从玩家决策动机层面打磨叙事选择的好方法文。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "be73904a-1c69-4745-b9b0-61a17980ef2d"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "8cc9a614-36c6-496a-9fa0-3421826718e0",
+      "url": "https://www.choiceofgames.com/2010/03/5-rules-for-writing-interesting-choices-in-multiple-choice-games/",
+      "title": "互动叙事游戏中如何设计选项的 5 条原则（Choice of Games）",
+      "recommendation": "经典的选择设计五原则，聚焦“让玩家在选项面前感到困难而有意义”，对互动叙事与分支剧情设计是长期有效的入门准则。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "be73904a-1c69-4745-b9b0-61a17980ef2d"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "065ec0fd-790a-45ee-832c-3810634d56ad",
+      "url": "https://zhuanlan.zhihu.com/p/2071647389358805678",
+      "title": "为什么游戏设计师要搭建自己的 harness",
+      "recommendation": "讨论游戏设计师为 AI/工作流自建 harness（工具与流程外壳）的价值与做法，把个人方法论沉淀成可复用工具，适合关注 AI 辅助设计的读者。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "f9198e91-d710-4819-bae3-0d20265c70e9",
+        "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "cb10068b-eaf2-4c06-8d1a-3cf218ed9af5",
+      "url": "https://www.raphkoster.com/2025/11/03/game-design-is-simple-actually/",
+      "title": "Game Design Is Simple, Actually（Raph Koster）",
+      "recommendation": "Raph Koster 对“游戏设计其实很简单”命题的再讨论，澄清简单与深刻之间的关系，是设计观念层面的高质量博客文章。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "be73904a-1c69-4745-b9b0-61a17980ef2d"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "3bbf1921-92aa-425c-a66f-40352b77c830",
+      "url": "https://www.zhihu.com/column/c_1296861437114707968",
+      "title": "关于 UI 设计和策划案结构的具体方法（知乎专栏）",
+      "recommendation": "系统讲 UI 设计方法以及策划案（设计文档）结构的知乎专栏，偏实操与案头功夫，适合 UI/策划新人补方法和文档写作规范。",
+      "categoryId": "interaction-design",
+      "tagIds": [
+        "f9198e91-d710-4819-bae3-0d20265c70e9"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "b8bbab3d-98f3-4623-8237-37e8bc1e2a13",
+      "url": "https://www.zhihu.com/question/2072756730061132359/answer/2074082552181167913?share_code=1e9j5usw3O4Wk&utm_psn=2076268733346080205",
+      "title": "UI 设计的基本基本原则和 UI 分类（知乎问答）",
+      "recommendation": "以问答形式梳理 UI 设计基本原则与 UI 类型划分，是对界面设计基础概念做索引/复习的快捷入口。",
+      "categoryId": "interaction-design",
+      "tagIds": [
+        "f9198e91-d710-4819-bae3-0d20265c70e9"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "cbd85104-d93e-4b27-85ab-4ef7a9daf89e",
+      "url": "https://www.reddit.com/r/gamedesign/comments/1b08jlb/jonas_tyrollers_process_for_designing_games/?share_id=CfXQPcFY4-pconguOW8ik&utm_content=2&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1",
+      "title": "Jonas Tyroller 的游戏设计流程（Reddit r/gamedesign）",
+      "recommendation": "社区对独立开发者 Jonas Tyroller 游戏设计流程的讨论帖，可从中提炼一人开发时原型、验证到迭代的实用流程与观点。",
+      "categoryId": "game-design",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "41e1e7f8-6c66-48e2-8797-0c7d6ff67c21",
+      "url": "https://blog.bscotch.net/post/indie-game-dev-timeline-for-how-many-dudes/",
+      "title": "《How Many Dudes》的开发和发布过程复盘（Bscotch）",
+      "recommendation": "独立工作室 Bscotch 完整复盘自家游戏的开发与发布时间线，涵盖设计支柱、Demo 验证、主播传播、愿望单目标等实战决策，是独立开发节奏管理的极佳案例。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "be73904a-1c69-4745-b9b0-61a17980ef2d"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "a7cae047-22f9-4405-82a9-3ca070a427ff",
+      "url": "https://www.zhihu.com/people/xie-e-ke-xue-jia/posts",
+      "title": "王子饼干：角色扮演类模拟经营游戏的引导体系构建方法（知乎主页）",
+      "recommendation": "知乎用户“王子饼干”的文章主页，包含《一种角色扮演类模拟经营游戏的引导体系构建方法》等设计文章，对模拟经营/角色扮演类游戏的引导（新手教学）体系设计有参考价值。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "f9198e91-d710-4819-bae3-0d20265c70e9"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "1f5e80ad-c7e1-4197-9045-0bf9c68568f1",
+      "url": "https://www.gamedeveloper.com/design/why-the-i-hearthstone-i-devs-wanted-to-make-an-auto-battler",
+      "title": "酒馆战棋相关 · 炉石团队为什么想做自走棋（Game Developer）",
+      "recommendation": "采访炉石团队做自走棋的动机与设计取舍，讲清酒馆战棋如何从“想做一个新模式”落地为具体规则，自走棋品类设计的重要一手资料。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "139a92d0-2d4c-4954-bb76-23e87310d4d2"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "6758ce60-3d01-4059-92f4-95f86e19523e",
+      "url": "https://www.pcgamer.com/the-making-of-hearthstone-battlegrounds-we-wanted-a-mode-that-didnt-feel-as-pulverising/",
+      "title": "酒馆战棋相关 · 炉石战棋的诞生：想要一个不那么碾压的模式（PC Gamer）",
+      "recommendation": "PC Gamer 的 making-of 长文，记录炉石战棋诞生时“别让玩家觉得被碾压”的目标如何影响自动战斗、节奏与随机性设计。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "139a92d0-2d4c-4954-bb76-23e87310d4d2"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "f7e2d309-c3e7-4e28-a264-2530e446265a",
+      "url": "https://hearthstone.blizzard.com/en-us/news/23935321",
+      "title": "酒馆战棋相关 · 种族差异（炉石官网新闻）",
+      "recommendation": "炉石官方新闻中关于“种族差异”的说明，适合查证战棋/炉石里随从种族设定的官方口径，作为机制考据来源。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "139a92d0-2d4c-4954-bb76-23e87310d4d2"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "f86a35fa-7f47-4200-b60b-cea33dff7078",
+      "url": "https://www.gameres.com/869529.html",
+      "title": "酒馆战棋相关 · 以《刀塔自走棋》和《酒馆战棋》为例研究自走棋设计（GameRes）",
+      "recommendation": "GameRes 上对自走棋品类的深度拆解，以两款代表作对比分析其循环、策略与商业化设计，是自走棋设计研究的中文长文资料。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "139a92d0-2d4c-4954-bb76-23e87310d4d2"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "f275ab0b-0448-4f94-83c1-bbe3e98f3d27",
+      "url": "https://www.gameres.com/865230.html",
+      "title": "酒馆战棋相关 · 酒馆战棋随机性设计分析（GameRes）",
+      "recommendation": "专门分析酒馆战棋随机性设计的文章，讨论随机如何服务于策略深度与节目效果，对做随机性驱动的玩法设计有参考意义。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "139a92d0-2d4c-4954-bb76-23e87310d4d2"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "35c8090d-1b80-4628-bf51-253f61188802",
+      "url": "https://howtomarketagame.com/2023/09/28/the-missing-middle-in-game-development/",
+      "title": "The Missing Middle：游戏开发中缺失的中间地带（How to Market a Game）",
+      "recommendation": "游戏营销博客对“夹在独立与 3A 之间的中间地带”的观察，讲清不同规模团队的市场定位与预算现实，对独立开发者做市场判断很有用。",
+      "categoryId": "ae7f5ddb-a89c-4ed5-8035-e354150ff7a5",
+      "tagIds": [
+        "be73904a-1c69-4745-b9b0-61a17980ef2d"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "989494b1-a30c-4503-8629-d4045eba30eb",
+      "url": "https://dontbelieveinme.neocities.org/posts/%5B%E7%BF%BB%E8%AF%91%5D2022-05-28-Spelunky-PartOne",
+      "title": "《Spelunky》by Derek Yu 中文翻译 · 前两章（上）",
+      "recommendation": "Derek Yu《Spelunky》设计论前两章的中文翻译，涉及随机生成与关卡设计的创作思想，对 roguelike 与程序化内容设计有启发。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "be73904a-1c69-4745-b9b0-61a17980ef2d"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "b56b585e-361a-4c7d-86c7-ca75665f2701",
+      "url": "https://dontbelieveinme.neocities.org/posts/%5B%E7%BF%BB%E8%AF%91%5D2022-05-16-Spelunky-PartTwo",
+      "title": "《Spelunky》by Derek Yu 中文翻译 · 前两章（下）",
+      "recommendation": "承接上一部分的《Spelunky》章节中文翻译，继续展开作者关于系统涌现与关卡结构的思考，适合与上篇连读。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "be73904a-1c69-4745-b9b0-61a17980ef2d"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "15ce5e2c-bce1-4117-8afd-2083d181f8bf",
+      "url": "https://zhuanlan.zhihu.com/p/53806267",
+      "title": "ARPG 中的刷怪机制",
+      "recommendation": "梳理 ARPG 刷怪（怪物刷新/遭遇）机制的文章，讲刷新节奏、密度与玩家体验的关系，做动作角色扮演类战斗与关卡设计时可参考。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "f9198e91-d710-4819-bae3-0d20265c70e9"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "3e1b495b-f74a-4052-abd2-0cf63d2ce99d",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDI0NjI5OA==&mid=2247484162&idx=1&sn=9e2c9706aceb2237a4f6f992d86b204c&chksm=c1d98b77f6ae026155a552082942749e22bfad19a5aa6cc65666101aac10ad2d40f5ecda6a0d&scene=178&cur_album_id=4079251714262581261&search_click_id=#rd",
+      "title": "万有引力之下：服务型游戏如何重构“好玩”的定义",
+      "recommendation": "从“服务型游戏”视角讨论好玩与长期留存的关系，分析运营型游戏如何重构体验目标，对做长线运营设计的团队有参考价值。",
+      "categoryId": "game-design",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "2ac7a2d5-7257-48ae-aeb8-2f5a0dfb3135",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDI0NjI5OA==&mid=2247484051&idx=1&sn=ab5d764af5a8dd86c43b73b4c11b225e&chksm=c1d98ae6f6ae03f08c334c4a157e50d9a54f388e7296333f3002b4c43a28090cfb27f8e76662&scene=178&cur_album_id=4079251714262581261&search_click_id=#rd",
+      "title": "Roguelike——从游戏类型到设计方法",
+      "recommendation": "把 Roguelike 从类型上升到设计方法来讲，拆解其随机、死亡、成长等内核要素如何迁移到其他游戏，设计方法层面价值很高。",
+      "categoryId": "game-design",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "be37a142-a0e5-4f09-9865-3626d7c7963b",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDI0NjI5OA==&mid=2247483969&idx=1&sn=245df885c48364b5c89cd3a11dce1db2&chksm=c1d98a34f6ae0322c6d2b7bec6616fb19b2e90a5b60874ee4d82e0cd781b0bd0fce8229d760b&scene=178&cur_album_id=4079251714262581261&search_click_id=#rd",
+      "title": "游戏系统设计：“为什么做”比“做了什么”更重要",
+      "recommendation": "强调系统设计要先回答“为什么做”，再谈具体功能，用目的倒推机制，是避免堆砌系统、保持设计一致性的好文章。",
+      "categoryId": "game-design",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "ec7b755d-d3e8-49d9-8652-7c939ddd7767",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDI0NjI5OA==&mid=2247484200&idx=1&sn=2c840961c183be6c7bc32bb2dc535be3&chksm=c1d98b5df6ae024b2a47573b7e88a5d4ce2ddf557080e5b6544e67de1071909481ae7d822161&scene=178&cur_album_id=4079251714262581261&search_click_id=#rd",
+      "title": "谈谈 RPG 叙事的系统搭建",
+      "recommendation": "谈 RPG 中叙事如何靠系统搭建而非纯文本，给出把剧情目标、任务与系统循环结合起来的思路，适合 RPG 叙事策划阅读。",
+      "categoryId": "game-design",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "e98ca525-cc72-405d-94ed-e4aad2d07d71",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyNDI0NjI5OA==&mid=2247484103&idx=1&sn=5f852ed4aca2d747596ee645d95d5de0&chksm=c1d98ab2f6ae03a411bb29ddbfbf17b32fe306b0cc51c22cc772722fbb6192b86934563a1cf7&scene=178&cur_album_id=4079251714262581261&search_click_id=#rd",
+      "title": "游戏中的价值：玩家为什么要捡起一根树枝？",
+      "recommendation": "从一个“捡树枝”的小问题切入，分析游戏如何为物品与行为赋予价值感，是理解奖励设计与玩家动机的生动案例。",
+      "categoryId": "game-design",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "ce6d755f-75ab-482e-af93-a936bbdf1817",
+      "url": "https://www.nintendo.com/en-gb/News/2026/April/Ask-the-Developer-Vol-21-Tomodachi-Life-Living-the-Dream-Chapter-1-3063510.html",
+      "title": "任天堂开发团队采访：朋友收集梦想生活（Ask the Developer Vol.21）",
+      "recommendation": "任天堂官方开发者访谈系列，围绕生活模拟类游戏的设计理念与制作细节展开，适合研究任天堂式轻社交玩法与角色互动设计。",
+      "categoryId": "ea68689a-3fa6-495f-944e-5c3d0f8bbc4e",
+      "tagIds": [
+        "8303fe05-b9d2-4d1a-8549-bdc720fcb9e8"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "dfbc90ec-9be2-4b9a-bd16-7b5f4877e23f",
+      "url": "https://www.plot-generator.org.uk/",
+      "title": "Plot Generator：情节生成器",
+      "recommendation": "在线情节/故事生成工具，可快速产出故事梗概、人物与场景设定，适合作为叙事构思与脑暴辅助的小工具。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "bf49bb8d-0966-4cf8-a5fa-8ab4b996ada5",
+      "url": "https://www.gamedeveloper.com/design/deep-dive-balancing-the-authentic-culinary-experience-with-chef-life-a-restaurant-simulator",
+      "title": "Chef Life：餐厅模拟器团队专访——在真实烹饪与游戏性间取得平衡（Game Developer）",
+      "recommendation": "对《Chef Life: A Restaurant Simulator》团队的深度专访，讲拟真烹饪体验与可玩性之间的平衡取舍，对模拟经营/题材拟真类设计有参考价值。",
+      "categoryId": "ea68689a-3fa6-495f-944e-5c3d0f8bbc4e",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "38f02525-2d43-452b-a4b9-65888f68aeba",
+      "url": "https://critical-distance.com/archives/",
+      "title": "Critical Distance：游戏设计领域博客文章汇总（Archives）",
+      "recommendation": "游戏设计/游戏分析领域的高质量博客文章聚合站，按主题与时间收录大量深度写作，适合长期检索与发现好文章。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "c555f9e4-0176-4074-8045-e03cd4a37dc4"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "6141b048-3831-4f07-b9bf-f1ffbdf0d1f2",
+      "url": "https://www.critical-distance.com/2026/01/01/this-year-in-videogame-blogging-2025/",
+      "title": "Critical Distance：2025 年游戏博客年度大汇总",
+      "recommendation": "Critical Distance 每年的年度盘点，把一整年值得读的游戏博客文章集中列出，是高效补课与检索当年高质量内容的入口。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "c555f9e4-0176-4074-8045-e03cd4a37dc4"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "b5da55a8-38a6-47b8-956f-8dd346809932",
+      "url": "https://www.foundationsofdigitalgames.org/",
+      "title": "FDG（Foundations of Digital Games）期刊/会议",
+      "recommendation": "游戏设计/游戏开发方向的高水平国际会议（含期刊论文）站点，适合检索游戏研究领域的正式学术成果。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "c851ac75-64b7-49f2-a1b6-b61bc7fa63fe",
+      "url": "https://gamestudies.org/2403/",
+      "title": "Game Studies 游戏研究期刊（当前期）",
+      "recommendation": "Game Studies 是游戏研究领域的代表性学术期刊，站点带检索功能，适合按主题查找游戏学术论文（北欧学派视角）。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "6bd6ae19-3619-4850-aa0d-ee2e9aff84bd",
+      "url": "https://gamestudies.org/2020/archive",
+      "title": "Game Studies：历史期次归档列表",
+      "recommendation": "Game Studies 期刊的历史期次列表页，可方便地回溯浏览各期目录，是检索该刊论文的导航入口。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "736161d3-983d-44bf-828b-47c86de96c8c",
+      "url": "https://dl.digra.org/index.php/dl",
+      "title": "DiGRA 会议论文汇总库（Digital Library）",
+      "recommendation": "DiGRA（数字游戏研究协会）论文数字图书馆，收录历年会议论文，是检索游戏研究学术论文的权威资源库。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "d0be7923-b08e-4b59-a44c-82f97248dfbe",
+      "url": "https://www.valuesatplay.org/game-tools",
+      "title": "Values at Play：将人类价值观融入游戏系统的工具合集",
+      "recommendation": "学术项目 Values at Play 整理的工具集，帮助设计师更有意识地把价值观落实到游戏系统设计中，是做价值导向设计的工具箱。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [
+        "c555f9e4-0176-4074-8045-e03cd4a37dc4"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "12a385c0-55e0-4ac7-8887-baec6dc8e4ae",
+      "url": "https://www.valuesatplay.org/research-resources",
+      "title": "Values at Play：游戏设计方法论论文汇总",
+      "recommendation": "Values at Play 项目整理的论文与资源清单，聚焦价值观融入游戏设计的方法论研究，适合按主题检索相关论文。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [
+        "c555f9e4-0176-4074-8045-e03cd4a37dc4"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "1d01fe2b-55f7-4cd2-8065-85041f7d9076",
+      "url": "https://gdpv.is",
+      "title": "GDPVis：一种基于 GDP wiki 的游戏设计模式可视化方法",
+      "recommendation": "把 Game Design Pattern Wiki 数据做成可视化界面的工具，可从图与关系角度浏览设计模式，适合做模式研究与灵感发散。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "f08b8e16-02cf-412a-a1b7-47011db8af5d",
+      "url": "https://dl.digra.org/index.php/dl/article/download/1293/1293/1290",
+      "title": "Gameplay Design Pattern Collection 论文（DiGRA）",
+      "recommendation": "记录 Game Design Pattern Wiki 建设过程中用户访谈与问题的学术论文，是了解该设计模式库方法与局限的原始文献。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "57b64e9b-1078-4be6-bb0a-0926c40a369d",
+      "url": "http://virt10.itu.chalmers.se/index.php/Main_Page",
+      "title": "Game Design Pattern Wiki 主页（Chalmers）",
+      "recommendation": "游戏设计模式 Wiki 的主页，系统收录通用游戏设计模式及其关系，是查询与学习设计模式词汇表的学术底本。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "70ef571f-2cef-4099-9b65-c7c8b5fa6bba",
+      "url": "http://virt10.itu.chalmers.se/index.php?title=Category:Patterns&pagefrom=Player+Characters#mw-pages",
+      "title": "Game Design Pattern Wiki：Patterns 列表页",
+      "recommendation": "GDP Wiki 中按分类浏览全部设计模式的列表页，适合快速浏览模式全貌并按类目检索。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "c731bccd-bb94-4510-8be4-1abd7248d1d4",
+      "url": "https://polarisgamedesign.com/reports/",
+      "title": "Polaris（马蹄铁项目精神续作）：游戏设计报告汇总",
+      "recommendation": "Polaris 延续 Project Horseshoe 的形式产出游戏设计圆桌报告，站内汇总历年报告，是深度设计主题（机制、系统难题）的高质量资源。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [
+        "c555f9e4-0176-4074-8045-e03cd4a37dc4"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "2011bd9f-01dd-4035-bb76-f53c9b119d25",
+      "url": "https://polarisgamedesign.com/the-polaris-list-2025/",
+      "title": "Polaris List 2025：游戏设计师参考最多的游戏排行",
+      "recommendation": "Polaris 年度榜单，统计游戏设计师们最常参考的游戏名单，可当作补经典作品与行业风向的清单使用。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "d9975d4f-1777-4f02-b74a-fb0c0567d153",
+      "url": "https://www.projecthorseshoe.com/reports/",
+      "title": "Project Horseshoe：马蹄铁项目报告汇总（Solving Game Design's Toughest Problems）",
+      "recommendation": "马蹄铁项目官网报告汇总，围绕“游戏设计最棘手问题”产出的资深设计师集体报告，主题深度与含金量都很高。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [
+        "c555f9e4-0176-4074-8045-e03cd4a37dc4"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "d63d8780-dcd2-40e9-b08f-79d52c8bf557",
+      "url": "https://www.projecthorseshoe.com/reports/featured/ph06r5.htm",
+      "title": "如何评价作为商品的游戏（Project Horseshoe 报告）",
+      "recommendation": "马蹄铁项目专题报告，讨论如何把游戏作为商品来评价，涉及商业与设计价值的权衡视角，对设计定位有启发。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "4301595d-0909-4e68-85f9-739c9ee7e15a",
+      "url": "https://www.gamedeveloper.com/production/deep-dive-5-lessons-learned-from-10-years-of-ingress",
+      "title": "Niantic（Ingress / Pokémon GO 母公司）专访：十年 Ingress 学到的 5 堂课",
+      "recommendation": "Niantic 团队十年运营 Ingress 的经验总结，围绕如何让玩家在现实世界探索中找到乐趣展开，对 LBS/户外玩法与长期运营设计很有参考价值。",
+      "categoryId": "ea68689a-3fa6-495f-944e-5c3d0f8bbc4e",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "a42c0291-34d4-4b24-9082-72dbe68e7fc0",
+      "url": "https://lostgarden.com/blog-archive/",
+      "title": "Lost Garden：游戏设计领域值得一读的文章与博客汇总",
+      "recommendation": "Daniel Cook（Lost Garden）的博客归档页，汇总了大量游戏设计、系统与体验层面的经典文章，适合按需回溯阅读。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "be73904a-1c69-4745-b9b0-61a17980ef2d"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "ddd54c04-7bb3-4907-aa56-4f22f8c120b8",
+      "url": "https://lostgarden.com/2018/01/24/cozy-games/",
+      "title": "关于 Cozy Game 的方方面面（Lost Garden / 马蹄铁项目）",
+      "recommendation": "Daniel Cook 从动机与系统角度系统剖析 Cozy Game 的舒适感来源，是理解治愈系/舒适游戏设计原理的重要文章。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "be73904a-1c69-4745-b9b0-61a17980ef2d"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "60b01f74-9882-4ca9-b34e-0791a97f7e54",
+      "url": "https://onefrankguy.github.io/nine-holes/",
+      "title": "How to Make a Video Game（nine-holes）",
+      "recommendation": "一个以“怎么做一款游戏”为主题的趣味网页项目，用分步/关卡式方式呈现游戏制作思路，适合作为游戏设计通识的轻量读物。",
+      "categoryId": "game-design",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "34a261c9-cddb-488c-829f-4ec447c0022e",
+      "url": "https://par.nsf.gov/servlets/purl/10061230",
+      "title": "Idle 游戏分类学（学术论文，NSF PAR）",
+      "recommendation": "对 Idle（放置类）游戏做分类研究的学术论文，给出系统的类型框架，研究放置类玩法与系统时可作文献底稿。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "0bab29f0-24bd-451e-a0fb-c43e10ef9eb6",
+      "url": "https://zhuanlan.zhihu.com/p/2066537005035606577?share_code=149Zev9w7cvvH&utm_psn=2068329916769235376",
+      "title": "7 月游戏 Agent 相关进展汇总（下半月）",
+      "recommendation": "按月汇总游戏 Agent（AI 智能体）方向的最新进展，覆盖论文与工程动态，是追踪 AI×游戏研究动向的情报型文章。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [
+        "f9198e91-d710-4819-bae3-0d20265c70e9",
+        "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92",
+        "c555f9e4-0176-4074-8045-e03cd4a37dc4"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "2a4ae9fe-22b4-4d99-97c2-172b1f4b06eb",
+      "url": "https://arxiv.org/html/2607.21461v2",
+      "title": "递归自我改进 Agent（arXiv 2607.21461）",
+      "recommendation": "关于让 Agent 递归自我改进的论文，探讨游戏/通用智能体持续迭代自身能力的方法，是追踪前沿 Agent 研究的重要来源。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [
+        "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "a0391517-300f-46ee-8d03-88f269affb6f",
+      "url": "https://arxiv.org/pdf/2607.28568",
+      "title": "Frontis-MA1：把“递归自我改进”放进可执行、可验证的工程环境（arXiv）",
+      "recommendation": "把递归自我改进从想法落地为可运行、可验证工程框架的论文，适合想了解该方向工程化路径与可复现性的读者。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [
+        "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "20d5d06c-564b-439c-b667-b9235fe1539f",
+      "url": "https://arxiv.org/html/2607.17250v1",
+      "title": "EvolvingWorld：让角色状态与世界状态共同演化（arXiv）",
+      "recommendation": "提出让角色状态与世界状态共同演化的世界模型论文，指向更一致、可持续演化的游戏世界模拟方向。",
+      "categoryId": "bd8a9853-0e62-444a-9107-12876155e521",
+      "tagIds": [
+        "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "42c9f203-f0a5-4e62-946b-fb46429739bb",
+      "url": "https://www.manhuagui.com/comic/6905/86391.html#p=22",
+      "title": "《我家的街猫》（木曜日的弗罗多）漫画页",
+      "recommendation": "一个漫画在线阅读页，属于轻松娱乐向收藏，与游戏设计无直接关系。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "e6d147db-5d06-412b-9726-f73b2a771dab",
+      "url": "https://deck.artofgamedesign.com/#/menu/54/?lang=en",
+      "title": "Deck of Lenses：游戏设计透镜卡组（Art of Game Design）",
+      "recommendation": "把《游戏设计艺术》的透镜做成可抽卡的网页工具，方便在做设计决策时随机抽取视角审视玩法，是设计评审的轻量辅助。",
+      "categoryId": "game-design",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "57106e58-c061-40e7-a168-37f564073bb6",
+      "url": "https://withorbit.com/",
+      "title": "Orbit：通过间隔复习深度内化想法的学习工具",
+      "recommendation": "通过周期性复习帮助把阅读内容真正内化的学习工具，适合配合读书/笔记流程使用，提升长期记忆效果。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "d564c599-c34c-4a9c-a5e7-dd1397b12ccd",
+      "url": "https://quantum.country/",
+      "title": "Quantum Country：用 Timeful Text 学习量子计算的实验项目",
+      "recommendation": "把间隔重复与深度文本结合的知名学习实验，用“可积累的记忆文本”教量子计算，是研究新型学习方法与工具设计的代表作。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "68105fe1-9e06-41a9-8f60-478e01d1745e",
+      "url": "https://andymatuschak.org/prompts/",
+      "title": "关于如何学习的 prompts 实验（Andy Matuschak）",
+      "recommendation": "Andy Matuschak 关于用提示（prompt）帮助学习与记忆的文章，讨论如何把知识转成可长期巩固的记忆形式，学习工具设计者可参考。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "157e2bc9-f94a-440d-a8b6-35ef4bf28190",
+      "url": "https://numinous.productions/timeful/",
+      "title": "Timeful Text：项目背景与理论依据",
+      "recommendation": "解释 Timeful Text（随时间累积记忆的文本形式）这一实验项目的背景与理论依据，是理解间隔重复式阅读设计的重要材料。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "7cbf0ea9-4a8d-4374-aefb-ae54aec6d43a",
+      "url": "https://andymatuschak.org/books/",
+      "title": "Why Books Don't Work（Andy Matuschak）",
+      "recommendation": "Andy Matuschak 论证“传统书籍为何难以让人真正学会”的文章，引出可积累、可复习的新型阅读设计，学习方法方向必读。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "286a3f5b-0dbb-4a17-b7bb-097f1ea32df3",
+      "url": "https://numinous.productions/ttft/",
+      "title": "如何开发具有变革性的思维工具（numinous.productions）",
+      "recommendation": "讨论如何设计与开发“能改变思维本身”的工具（如间隔重复阅读、记忆系统），把工具设计与认知科学结合，做学习工具必读长文。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "dffe6a2d-7685-4042-8e78-ad44b7f55d78",
+      "url": "https://zettelkasten.de/posts/create-zettel-from-reading-notes/",
+      "title": "笔记的原子性原则（Zettelkasten）",
+      "recommendation": "讲如何把阅读笔记加工成原子化、可复用的卡片笔记，是落实 Zettelkasten（卡片盒笔记法）的方法文章，适合做知识管理。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [
+        "be73904a-1c69-4745-b9b0-61a17980ef2d"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "3cbe5c13-8976-457d-afb1-f067658994ad",
+      "url": "https://store.steampowered.com/app/4537400/Paper2Galgame/",
+      "title": "Paper2Galgame（Steam 商店页）",
+      "recommendation": "Steam 上一款以“把文本/纸上内容变成 Galgame”为卖点的应用页，可作为叙事游戏/文字游戏工具链的案例收藏。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [
+        "8840d9ee-e831-4c00-aeee-3f6f3bc5275c"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "9556e537-986b-4dc9-b90d-fae674ac98e7",
+      "url": "https://nownownow.com/about",
+      "title": "关于 Now Page（nownownow.com）",
+      "recommendation": "解释“Now 页面”运动与规则的官方介绍页，适合想为自己的个人站建立 now page 或了解这种内容形式的人阅读。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "3e9a8bed-9db3-4ae7-9f3e-1efd008d3cd1",
+      "url": "https://emrah.ca/articles/still-human-still-searching",
+      "title": "一个假装成命令行的网站：如何用链接关联文档（关于整理与学习，emrah.ca）",
+      "recommendation": "一个把网站做成命令行风格的示例，同时示范如何用链接把整理与学习笔记串成知识网络，对做个人知识库/笔记系统很有启发。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "388e72f9-5ab5-4eee-9da6-52c16da940ca",
+      "url": "https://publish.obsidian.md/discretecs/Graphs/Chromatic+number",
+      "title": "链接关联文档示例：计算机科学笔记（Obsidian Publish）",
+      "recommendation": "Obsidian 发布的计算机科学主题笔记页，用图谱/链接组织离散数学内容，示范了卡片与双向链接在学科学习中的用法。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "c1e7af0c-0c7d-4f6b-963f-b7de65360766",
+      "url": "https://arkadiuszlenkiewicz.pl/Home",
+      "title": "链接关联文档示例：信息管理从业者的 Evergreen 式笔记项目",
+      "recommendation": "一位信息管理从业者公开的 Evergreen 式笔记主页，示范如何长期积累、用链接管理专业领域的个人知识库。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "c5f4dda9-af3f-4066-b61a-4e298f24b9ed",
+      "url": "https://lab.marconoris.com/now",
+      "title": "链接关联文档示例：艺术家笔记（now 页）",
+      "recommendation": "艺术家发布的“now/now页”式站点，展示个人创作状态与笔记的组合表达，可参考其内容组织与呈现方式。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "5a03b37c-d113-4192-90f9-77ada968b28e",
+      "url": "https://diataxis.fr/start-here/",
+      "title": "Diátaxis：tutorial / how-to / reference / explanation 的职责分离",
+      "recommendation": "把文档写作按教程、How-to、参考、解释四类分离的方法论框架，适合游戏设计文档与技术写作的结构设计。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "c71dda3d-199e-42b0-ad29-831f33041a2b",
+      "url": "https://notes.andymatuschak.org/z5E5QawiXCMbtNtupvxeoEX?stackedNotes=zSK4LyrCbG9zDrdCWmcovUW",
+      "title": "Evergreen Notes：可积累的常青笔记规范（Andy Matuschak）",
+      "recommendation": "Andy Matuschak 的常青笔记方法条目，讲如何写“随时间演进、可长期积累”的笔记，是知识管理方法的经典来源。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "ecfffa1f-1f03-4e97-a148-02051c410d92",
+      "url": "https://andymatuschak.org/",
+      "title": "Andy Matuschak 个人主页",
+      "recommendation": "Andy Matuschak 的个人主页，聚合了大量关于学习、记忆、笔记与思维工具的文章与实验，是相关领域的高质量资源入口。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "cb5b8732-1a1c-423e-99ec-d1a080108bcc",
+      "url": "https://zhuanlan.zhihu.com/p/78924481015",
+      "title": "游戏的驱动力",
+      "recommendation": "分析驱动玩家持续游玩的动机与驱动力来源的文章，从心理与系统层面拆解留存因素，适合做游戏动机设计的参考。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "f9198e91-d710-4819-bae3-0d20265c70e9"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "6e5c5dcc-f36d-480f-939d-4b6f949e0e16",
+      "url": "https://www.bilibili.com/video/BV1pXLd6uEGi?spm_id_from=333.1387.favlist.content.click",
+      "title": "卡牌游戏设计风味分析结构（B 站视频）",
+      "recommendation": "视频讲解如何用“风味分析”结构拆解卡牌游戏设计，适合学习卡牌文本、美术与机制如何共同塑造主题风味。",
+      "categoryId": "game-design",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "ea30b5f4-8d38-43ba-9192-ff6405a1dcd1",
+      "url": "https://www.bilibili.com/video/BV1tGTk6SEJm/?spm_id_from=333.1007.tianma.2-2-5.click&vd_source=72ed6449311b15a5a0fcc50a767964c3",
+      "title": "任天堂的设计思路（B 站视频）",
+      "recommendation": "梳理任天堂设计理念的视频内容，从玩法驱动、减法设计等角度总结任天堂式思路，适合快速建立对任天堂设计的整体认知。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "8303fe05-b9d2-4d1a-8549-bdc720fcb9e8"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "28b52084-fee6-412d-8fc5-5f6e54ef80a1",
+      "url": "https://zhuanlan.zhihu.com/p/2054502607784354400?share_code=IIEgUVUnXnCW&utm_psn=2065498693818757636",
+      "title": "游戏设计理论相关（知乎专栏文章）",
+      "recommendation": "一篇汇总/展开游戏设计理论的知乎文章，覆盖面较广，可作为理论复习与查漏补缺的索引。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "f9198e91-d710-4819-bae3-0d20265c70e9"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "c548034d-de4d-4550-a7d5-94afbfbb6691",
+      "url": "https://tynansylvester.com/",
+      "title": "Tynan Sylvester 个人网站（《RimWorld》与 Designing Games 作者）",
+      "recommendation": "《RimWorld》开发者、Designing Games 作者 Tynan Sylvester 的个人网站，含大量设计与开发随笔，是值得关注的一手作者资源。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "be73904a-1c69-4745-b9b0-61a17980ef2d"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "bb76bc7f-11e9-41e1-9259-2fbe2fcf55cd",
+      "url": "https://archive.org/details/@superbio",
+      "title": "PS2 / NDS / GBA 游戏 ROM 合集（archive.org）",
+      "recommendation": "archive.org 用户上传的复古主机游戏 ROM 合集，适合怀旧考古、研究旧作与跨世代玩法比较时取用。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [
+        "c555f9e4-0176-4074-8045-e03cd4a37dc4"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "7182cd64-61e4-4883-b346-764ffb572537",
+      "url": "https://blog.chosenconcept.dev/GDC-transcript/?v=j-5BaEoSU8Y",
+      "title": "文档化 GDC 演讲：项目页（chosenconcept）",
+      "recommendation": "把 GDC 演讲做“文档化”（可检索/可读文字稿）处理的项目页，便于快速检索 GDC 议题内容，适合做演讲资料整理工具来用。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "69f2b194-ba93-47b1-a161-88c5c471eb66",
+      "url": "https://blog.chosenconcept.dev/GDC-transcript/transcript.html?v=j-5BaEoSU8Y&l=en",
+      "title": "文档化 GDC 演讲：转录示例页（transcript.html）",
+      "recommendation": "GDC 演讲文档化项目的转录示例页面，可查看某场演讲被整理成文字稿后的实际效果与阅读体验。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "e2f9c33b-58da-4465-a6da-11b998423f65",
+      "url": "https://github.com/dklassic/GDC-transcript/",
+      "title": "文档化 GDC 演讲：GitHub 仓库（dklassic/GDC-transcript）",
+      "recommendation": "GDC 演讲文档化项目的开源仓库，可查看实现方式或自行部署，适合关注演讲文字化工具的开发者。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "28d15770-37d3-484b-b9c1-6269ba760551",
+      "url": "https://zellij.dev/screencasts/",
+      "title": "Zellij 教程（官方 screencasts）",
+      "recommendation": "Zellij（终端多路复用器）官方视频教程合集，与游戏设计无关，属于工具学习资源。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "f905141d-5aca-4edc-bbf4-db50ec032de0",
+      "url": "https://mp.weixin.qq.com/s/n810gJTtL2M0ygcuCF5JUA",
+      "title": "Godot MCP 服务总结文章（公众号）",
+      "recommendation": "总结 Godot 引擎接入 MCP（Model Context Protocol）服务的文章，覆盖 AI 与游戏引擎集成的方案梳理，做 AI×游戏开发可参考。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "9a794e03-315a-4f86-8a15-93942576e5db",
+      "url": "https://github.com/hi-godot/godot-ai",
+      "title": "godot-ai：Godot 的 MCP / AI 集成仓库（GitHub）",
+      "recommendation": "为 Godot 引擎提供 MCP/AI 能力的开源仓库，让 AI 助手能读写引擎状态，是研究 AI 辅助游戏开发工具链的直接源码入口。",
+      "categoryId": "game-design",
+      "tagIds": [
+        "a1f8b20e-8d78-42bd-8b70-ec3d71be3b92"
+      ],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "8ef4bd97-79d1-4eeb-951a-06cd670d36c1",
+      "url": "https://neal.fun/wiki-spy/",
+      "title": "Wiki Spy：neal.fun 的新玩意（好玩的网页）",
+      "recommendation": "neal.fun 出品的趣味小网页，属娱乐向收藏，可当摸鱼/灵感放松用。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "ea135494-7225-4c37-9972-8232499371fb",
+      "url": "https://amix-design.com/asoboad/tools/d-formula/",
+      "title": "d-formula：随机 SVG 生成工具（amix-design）",
+      "recommendation": "在线随机生成 SVG 图形的视觉小工具，适合随手生成图案灵感或占位素材，属设计辅助工具类资源。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "3ddc75e3-a3e2-4d35-86aa-a71cd2689d3f",
+      "url": "https://ludonauta.itch.io/gameplay-library",
+      "title": "Gameplay Library：玩法图书馆（Ludonauta, itch.io）",
+      "recommendation": "一个以“玩法/机制”为线索整理的参考库（itch.io 页面），适合做机制检索、灵感收集与设计教学参考。",
+      "categoryId": "game-design",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
+    },
+    {
+      "id": "2ad7121f-22d9-4c55-a0dc-bfaa97d441a3",
+      "url": "https://x.com/heynavtoor/status/2067923911883579628?s=46",
+      "title": "打出更小安装包的 Electron 替代方案（X 帖子）",
+      "recommendation": "讨论用更小安装包方案替代 Electron 的 X 帖子，与游戏设计无直接关系，属于桌面应用技术选型信息。",
+      "categoryId": "04670834-4278-4770-8e36-d36e2cc91ae3",
+      "tagIds": [],
+      "status": "ai-draft",
+      "createdAt": "2026-09-03T13:43:42.526Z",
+      "updatedAt": "2026-09-03T13:43:42.526Z",
+      "publishedAt": null
     }
   ]
 }
